@@ -13,18 +13,22 @@
 
 # AI Immortal
 
-AI Immortal is a curated list of AI Tools, AI Agents and Products.
+AI Immortal is a curated list of AI tools, AI agents, and products—and shareable learning directories for families and students on [QuestTree](https://www.questtree.net).
 
 ### Products
 
-- [Best AI for Kids Website](https://www.bestaiforkids.net) - Discover and explore the best AI-powered tools and educational resources
-- [AI Lists by Users](https://www.bestaiforkids.net/ai-tools) - Lists of AI tools list curated by users
-- [AI Resources by Users](https://www.bestaiforkids.net/resource/educational-informational) - Lists of AI resources curated by users
+- [Best AI for Kids](https://www.bestaiforkids.net) — Discover and explore AI-powered tools and educational resources
+- [AI Lists by Users](https://www.bestaiforkids.net/ai-tools) — AI tool lists curated by users
+- [AI Resources by Users](https://www.bestaiforkids.net/resource/educational-informational) — Educational resources curated by users
+- [QuestTree](https://www.questtree.net) — Learning guidance and curated resources organized by real situations, subjects, and study skills
 
 ## Social Media
 
 - [Submit AI Tools](https://www.bestaiforkids.net/submit)
 
-## You can find following projects on our GitHub
+## Projects on GitHub
 
-- [Awesome AI Tools](https://github.com/ai-immortal/awesome-ai-tools) - Curated list of productivity tools and products
+- [Awesome AI Tools](https://github.com/ai-immortal/awesome-ai-tools) — Curated list of productivity tools and products
+- [Parents and Kids Guide](https://github.com/ai-immortal/parents-and-kids-guide) — [QuestTree](https://www.questtree.net) **situation** pages with links and descriptions: [12 parent situations](https://github.com/ai-immortal/parents-and-kids-guide#parent-situations) (homework, screen time, online safety, focus, and more — [browse](https://www.questtree.net/parent/situations)) and [13 learner situations](https://github.com/ai-immortal/parents-and-kids-guide#learner-situations) (homework stress, focus, friend drama, exams, and more — [browse](https://www.questtree.net/learner/situations))
+- [Awesome Learner Resources](https://github.com/ai-immortal/awesome-learner-resources) — [QuestTree](https://www.questtree.net) **resources** catalog: 2,000+ curated tools and guides by situation, subject, and function ([browse resources](https://www.questtree.net/resources?function=all&subject=all))
+
